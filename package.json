@@ -29,18 +29,18 @@
     "better-sqlite3": "^13.0.3"
   },
   "devDependencies": {
-    "@sveltejs/kit": "^3.0.0",
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
-    "@tailwindcss/vite": "^4.3.3",
+    "@sveltejs/kit": "^3.5.3",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/better-sqlite3": "^9.6.0",
-    "@types/node": "^26.6.4",
-    "svelte": "^5.57.1",
-    "svelte-check": "^4.7.6",
+    "@types/node": "^26.6.12",
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.1",
     "tailwindcss": "^4.3.3",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "vite": "^8.3.2",
-    "vitest": "^5.0.3"
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   },
   "allowScripts": {
     "better-sqlite3@13.0.3": true,
